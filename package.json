@@ -1,0 +1,11 @@
+{
+  "name": "catalyst-slack-slow-command",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/slack_command && npm ci --prefix functions/slack_worker",
+    "test": "node --test test/*.test.js",
+    "send": "node test/send.js"
+  }
+}

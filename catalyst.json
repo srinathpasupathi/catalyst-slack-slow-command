@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["slack_command", "slack_worker"],
+    "ignore": []
+  }
+}

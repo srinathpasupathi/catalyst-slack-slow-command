@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "slack_command",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "SLACK_SIGNING_SECRET": "replace-me",
+      "SLACK_TEAM_ID": "replace-me",
+      "JOB_POOL": "slack_jobs"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

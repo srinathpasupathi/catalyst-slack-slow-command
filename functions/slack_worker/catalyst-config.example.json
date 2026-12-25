@@ -1,0 +1,11 @@
+{
+  "deployment": {
+    "name": "slack_worker",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "SLACK_BOT_TOKEN": ""
+    }
+  },
+  "execution": { "main": "index.js" }
+}
