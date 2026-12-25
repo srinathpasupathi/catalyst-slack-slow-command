@@ -159,9 +159,13 @@ HTTP/1.1 401
 ## When not to use this
 
 - Your work always takes less than about a second. Answer directly.
-- Your work takes more than 5 minutes. You can raise the limit in `worker.js`, but then you also have to raise the lease and the job retries. A job function [stops after 15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/).
+- Your work takes more than 5 minutes. You can raise the limit in `worker.js`, but then you also have to raise the lease and the job retries. A job function [stops after 15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/) by default.
 - You publish the app for many workspaces. This example knows one workspace and has no OAuth flow.
 - The command changes something that must happen only once, such as a payment. Add your own protection in `work.js`.
+
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
 
 ## Related examples
 

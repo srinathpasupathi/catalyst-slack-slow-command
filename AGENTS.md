@@ -38,3 +38,7 @@ Slow Slack slash command on Catalyst by Zoho. Two Node functions, two Data Store
 - Do not log a whole SDK error. Some contain the request headers with the access token.
 - `WORK_LIMIT_MS`, `RUN_LIMIT_MS`, `LEASE_MS` and `job_config` belong together: a run gives up before its lease ends, and the last retry comes after the lease and before the `response_url` expires.
 - Do not put a value into ZCQL without one of the checks in `store.js`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
