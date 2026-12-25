@@ -71,7 +71,7 @@ You need a Catalyst project, a Slack workspace where you can install an app, Nod
 
 3. [Create a Slack app](https://api.slack.com/apps) for your workspace. You find the signing secret under Basic Information.
 
-4. Link the folder to your project. Keep the existing `catalyst.json` if it asks.
+4. Link the folder to your project. Check afterwards that the content of `catalyst.json` is unchanged. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```sh
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
